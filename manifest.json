@@ -1,0 +1,17 @@
+{
+  "name": "Lichtvlucht",
+  "short_name": "Lichtvlucht",
+  "lang": "nl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#17163a",
+  "theme_color": "#17163a",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
